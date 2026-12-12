@@ -1,0 +1,6 @@
+{
+  "name": "碼匠 QR Studio — 專業全能 QR Code 產生器",
+  "description": "純瀏覽器本機運作的繁體中文 QR Code 產生器，支援多種內容格式、自訂外觀與 Logo、品質檢測、圖片解碼、IndexedDB 歷史紀錄、CSV/Excel 批次 ZIP 匯出與 A4 列印排版。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
